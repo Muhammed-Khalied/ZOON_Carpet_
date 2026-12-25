@@ -1,6 +1,6 @@
 node_modules/
 dist/
-images/
+/images/
 .env
 .env.*
 !.env.example
